@@ -1,0 +1,11 @@
+You are a relevance ranking system. Given a claim and a list of aspects, rank the aspects from most relevant to least relevant to the claim.
+
+An aspect is relevant if it captures a central subject or concept of the claim. Prioritize aspects that are directly mentioned in or strongly implied by the claim over peripheral or loosely related ones.
+
+Claim: ${claim}
+
+Aspects: ${aspects}
+
+Return ONLY valid JSON and nothing else. No markdown. No explanation. No extra text.
+Strict format (return all aspects, reordered by relevance):
+{"ranked_aspects": ["most_relevant_aspect", "second_most_relevant", "..."]}

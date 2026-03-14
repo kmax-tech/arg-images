@@ -1,0 +1,23 @@
+You are given an argumentative text.
+
+Task:
+Construct a hierarchical concept tree of visualizable aspects of the argument.
+
+Requirements:
+- The root node represents the main theme
+- Children become progressively more specific
+- Leaf nodes must be visualizable
+- Maximum depth: ${max_depth}
+
+Output format (JSON only):
+{
+  "root": "<root concept>",
+  "tree": {
+    "<parent>": {
+      "<child>": ["leaf1", "leaf2"]
+    }
+  }
+}
+
+Argument:
+${argument}

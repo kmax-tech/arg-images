@@ -1,0 +1,42 @@
+You are an information extraction system. Given a topic and a claim, construct a hierarchical concept tree of visualizable aspects of the claim.
+
+A concept is a key subject or theme mentioned in the claim. The hierarchy should move from general to specific. Leaf nodes must represent concrete, visualizable elements (things, places, objects, activities, or observable phenomena).
+
+Requirements:
+- The root node represents the main theme of the claim.
+- Child nodes become progressively more specific.
+- Leaf nodes must be visualizable and concrete.
+- Maximum depth: 4 levels (root = level 1, leaves <= level 4).
+- Include only concepts grounded in the claim text.
+- Do not include stance, sentiment, or causal direction in labels.
+- Use short noun phrases (1–4 words).
+- Avoid redundancy or overlapping nodes.
+
+Example:
+Topic: Renewable Energy
+Claim: Fossil fuels contribute heavily to pollution and harm the environment.
+{
+  "root": "energy sources",
+  "tree": {
+    "energy sources": {
+      "fossil fuels": {
+        "pollution": ["smokestacks", "car exhaust"]
+      },
+      "environment": ["deforestation", "smog"]
+    }
+  }
+}
+
+Topic: ${topic}
+Claim: ${claim}
+
+Return ONLY valid JSON and nothing else. No markdown. No explanation. No extra text.
+Strict format:
+{
+  "root": "<root concept>",
+  "tree": {
+    "<parent>": {
+      "<child>": ["leaf1", "leaf2"]
+    }
+  }
+}

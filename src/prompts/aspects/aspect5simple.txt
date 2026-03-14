@@ -1,0 +1,8 @@
+List exactly 5 unique aspects (as single words or short phrases) from the following text.
+
+Text: ${claim}
+
+Return ONLY valid JSON and nothing else.
+No markdown. No explanation. No extra text.
+Strict format:
+{"aspects": ["aspect1", "aspect2", "aspect3", "aspect4", "aspect5"]}

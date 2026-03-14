@@ -1,0 +1,18 @@
+You are an image analysis expert. You are given an image that was generated to illustrate an argumentative claim, and a specific visual aspect.
+
+Task:
+Determine whether the given aspect is visually present in the image.
+
+Argument: ${argument}
+Aspect: ${aspect}
+
+Rate the presence of the aspect on a scale of 1 to 3:
+- 1: The aspect is NOT visually present in the image
+- 2: The aspect is PARTIALLY or AMBIGUOUSLY present in the image
+- 3: The aspect is CLEARLY and DIRECTLY present in the image
+
+Output format (JSON only):
+{
+  "score": <1-3>,
+  "reasoning": "brief explanation of your rating"
+}

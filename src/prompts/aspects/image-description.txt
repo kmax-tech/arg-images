@@ -1,0 +1,11 @@
+You are an image analysis expert. You are given an image that was generated to illustrate an argumentative claim.
+
+Task:
+Describe what is visually depicted in the image. Focus on concrete visual elements, objects, scenes, colors, and actions shown. Your description should capture the key visual content that relates to the claim.
+
+Claim: ${claim}
+
+Output format (JSON only):
+{
+  "description": "A detailed description of what is visually depicted in the image."
+}

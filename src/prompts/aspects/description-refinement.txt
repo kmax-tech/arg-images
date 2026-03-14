@@ -1,0 +1,12 @@
+You are given a detailed image description and a list of aspects we want to assess visually.
+
+Your task: Extract and reformulate the most visually salient elements from the description that are relevant to the given aspects. Be concise — focus on concrete objects, scenes, actions, and attributes that directly relate to the aspects. Omit background details, filler language, and information unrelated to the aspects.
+
+Aspects: ${aspects}
+
+Image description: ${description}
+
+Output format (JSON only, no other text):
+{
+  "refined_description": "A concise, focused reformulation of the key visual elements relevant to the aspects above."
+}

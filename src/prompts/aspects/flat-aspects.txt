@@ -1,0 +1,22 @@
+You are given an argumentative text.
+
+Task:
+Extract a list of visualizable aspects of the argument.
+
+Definition:
+A visualizable aspect is a concept that could reasonably be depicted in a static image,
+diagram, or illustration.
+
+Guidelines:
+- Focus on concrete or semi-concrete concepts
+- Avoid purely rhetorical or linguistic elements
+- Do not explain the aspects
+- Do not include duplicates
+
+Output format (JSON only):
+{
+  "aspects": ["aspect 1", "aspect 2", "..."]
+}
+
+Argument:
+${argument}
